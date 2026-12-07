@@ -4,9 +4,15 @@
 
 This is the repository for the <a href="https://www.w3.org/2021/sdw/">Spatial Data on the Web Working Group</a>, a collaborative project between <a href="http://www.w3.org/">W3C</a> and <a href="http://www.opengeospatial.org/">OGC</a>.
 
-The repo is used for developing editors drafts of the Working Group's <a href="https://www.w3.org/2021/10/sdw-charter.html#deliverables">deliverables</a> and related resources.
+The repo has been used for developing editors drafts of the Working Group's <a href="https://www.w3.org/2024/11/sdw-wg-charter.html#deliverables">deliverables</a> and related resources.
 
-Please note that the Working Group follows in the footsteps of the <a href="https://www.w3.org/2017/sdwig/">Spatial Data on the Web Interest Group</a> and the <a href="https://www.w3.org/2015/spatial/">Spatial Data on the Web Working Group</a>, and some of the material in this repository was initially developed and published by these predecessors.
+The Working Group follows in the footsteps of the <a href="https://www.w3.org/2017/sdwig/">Spatial Data on the Web Interest Group</a> and the <a href="https://www.w3.org/2015/spatial/">Spatial Data on the Web Working Group</a>, and some of the material in this repository was initially developed and published by these predecessors.
+
+## SSN New Edition
+
+Work on a **new edition of the [Semantic Sensor Network (SSN) Ontology](https://www.w3.org/TR/vocab-ssn/)** is recorded in a separate repository: [https://github.com/w3c/sdw-sosa-ssn](https://github.com/w3c/sdw-sosa-ssn). The [editor's draft](https://w3c.github.io/sdw-sosa-ssn/ssn/) is available at https://w3c.github.io/sdw-sosa-ssn/ssn/. 
+
+The new edition adds many of the terms from [ssn-extensions](https://www.w3.org/TR/vocab-ssn-ext/) into the core SSN Ontology, as well as functionality from the 2023 Revision of ISO 19156 - Observations, Measurements and Samples (available freely as [OGC Abstract Specification - Topic 20](https://docs.ogc.org/as/20-082r4/20-082r4.html)). 
 
 ## References
 
@@ -129,10 +135,10 @@ Each deliverable has its own folder. The issue tracker uses labels to distinguis
     <br/><a href="https://www.w3.org/TR/vocab-owl-time-rel/">W3C Interest Group Note</a>
   </dd>
     
-  <dt><a href="https://github.com/w3c/sdw/tree/gh-pages/time">time</a></dt>
+  <dt><a href="https://github.com/w3c/sdw-time">sdw-time</a></dt>
   <dd>
-    The Time Ontology in OWL Recommendation initially developed by the Spatial Data on the Web Working Group.
-    <br/><a href="https://w3c.github.io/sdw/time/">Editor's Draft</a>
+    (Separate repository.) The Time Ontology in OWL Recommendation initially developed by the Spatial Data on the Web Working Group.
+    <br/><a href="https://w3c.github.io/sdw-time/">Editor's Draft</a>
     <br/><a href="https://www.w3.org/TR/owl-time/">W3C Candidate Recommendation</a>
   </dd>
   
