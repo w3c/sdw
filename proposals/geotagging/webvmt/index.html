@@ -14,9 +14,10 @@
           mailto: "rob.smith@awayteam.co.uk",
           company: "Away Team Software Ltd",
           companyURL: "http://www.awayteam.co.uk",
-          w3cid: 105524
+          w3cid: 105524,
+          orcid: "https://orcid.org/0009-0003-4374-814X"
         }],
-        charterDisclosureURI: "https://www.w3.org/2017/sdwig/charter.html#patentpolicy",
+        charterDisclosureURI: "https://www.w3.org/2024/11/sdw-wg-charter.html#patentpolicy",
         edDraftURI: "https://w3c.github.io/sdw/proposals/geotagging/webvmt/",
         shortName: "webvmt",
         group: "wg/sdw",
@@ -25,7 +26,7 @@
         otherLinks: [{
           key: "OGC Document Number",
           data: [{
-            value: "OGC 23-037"
+            value: "OGC 26-068"
             }]
       }]};
     </script>
@@ -349,11 +350,11 @@
       <p>
         The format mimics WebVTT's structure and syntax for media synchronisation, with cue details listed in an accessible text-based file linked to a <code>&lt;video&gt;</code> or <code>&lt;audio&gt;</code> DOM element by a child <code>&lt;track&gt;</code> element in an HTML document. HTML cue support has extended beyond that of WebVTT to include unbounded cues for streaming, cue interpolation and negative cue times for non-destructive synchronisation.
       </p>
-      <pre class='nohighlight example' title='WebVMT Basic HTML'>
+      <pre class='nohighlight example' title='WebVMT Basic Map HTML'>
 &lt;!doctype html&gt;
 &lt;html&gt;
   &lt;head&gt;
-    &lt;title&gt;WebVMT Basic Example&lt;/title&gt;
+    &lt;title&gt;WebVMT Basic Map Example&lt;/title&gt;
   &lt;/head&gt;
   &lt;body&gt;
     &lt;!-- Video display --&gt;
@@ -578,6 +579,26 @@ NOTE Style blocks may not appear after the first cue
       </section>
       <section id='data-synchronization'>
         <h2>Data Synchronization</h2>
+        <p>
+          This example shows an HTML page with synchronized data only and no map display. The <code>&lt;track&gt;</code> element generates cue events that may be handled by event listeners implemented in JavaScript.
+        </p>
+        <pre class='nohighlight example' title='WebVMT Basic Sync HTML'>
+&lt;!doctype html&gt;
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;title&gt;WebVMT Basic Sync Example&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;!-- Video display --&gt;
+    &lt;video controls width="640" height="360"&gt;
+      &lt;source src="video.mp4" type="video/mp4"&gt;
+      &lt;track src="data-sync.vmt" kind="metadata"&gt;
+      Your browser does not support the video tag.
+    &lt;/video&gt;
+    &lt;!-- No map display --&gt;
+  &lt;/body&gt;
+&lt;/html&gt;
+        </pre>
         <section id='time-aligned-data'>
           <h2>Time-Aligned Data</h2>
           <p>
@@ -591,12 +612,6 @@ NOTE Associated video
 MEDIA
 url:Animals.mp4
 mime-type:video/mp4
-
-NOTE Map config
-
-MAP
-lat:51.1618 lng:-0.1428
-rad:200
 
 NOTE Cat, top left, after 5 secs until 25 secs
 
@@ -629,7 +644,7 @@ mime-type:video/mp4
 
 NOTE Global metadata in header block
 
-DATA type:org.webvmt.camera.fixed.example
+DATA type:org.webvmt.example.camera-fixed
 { "max-resolution": [ 3840, 2160 ],
   "max-fps": 60,
   "zoom-range-mm": { "min": 70, "max": 200 },
@@ -638,7 +653,7 @@ DATA type:org.webvmt.camera.fixed.example
 NOTE Timed metadata in cues after header
 
 00:00:00.000 --&gt; 00:05:00.000
-{ "sync": { "type": "org.webvmt.camera.dynamic.example", "data":
+{ "sync": { "type": "org.webvmt.example.camera-dynamic", "data":
   { "zoom-mm": 100, "resolution": [ 1920, 1080 ], "fps": 30, "light-on": "false" }
 } }
           </pre>
